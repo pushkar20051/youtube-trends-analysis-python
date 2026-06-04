@@ -32,7 +32,12 @@ This project analyzes YouTube trending videos using Python and data visualizatio
 
 ## Dataset
 
-The project uses the YouTube Trending Videos dataset, containing information such as video titles, channel names, views, likes, dislikes, comments, and trending dates.
+The dataset used for this project is the YouTube Trending Videos Dataset from Kaggle.
+
+Due to GitHub file size limitations, the dataset is not included in this repository.
+
+Dataset Source:
+https://www.kaggle.com/datasets/datasnaek/youtube-new
 
 ## Author
 
