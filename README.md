@@ -1,2 +1,40 @@
-# youtube-trends-analysis-python
-Analyzing YouTube trending videos using Python to discover trends, audience engagement, and content performance.
+# YouTube Trending Video Analysis
+
+This project analyzes YouTube trending videos using Python and data visualization techniques. The goal is to identify trends, popular content categories, top-performing channels, and user engagement patterns.
+
+## Features
+
+* Data Cleaning and Preprocessing
+* Exploratory Data Analysis (EDA)
+* Analysis of Trending Video Categories
+* Top Channels and Most Viewed Videos
+* Likes, Views, and Comments Relationship Analysis
+* Engagement Rate Calculation
+* Correlation Analysis using Heatmaps
+* Data Visualization with Matplotlib and Seaborn
+
+## Tools & Technologies
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+## Key Insights
+
+* Identified the most popular trending video categories.
+* Analyzed channels with the highest number of trending videos.
+* Explored the relationship between views, likes, and comments.
+* Calculated engagement rates to measure audience interaction.
+* Visualized trends and patterns through charts and graphs.
+
+## Dataset
+
+The project uses the YouTube Trending Videos dataset, containing information such as video titles, channel names, views, likes, dislikes, comments, and trending dates.
+
+## Author
+
+Pushkar Kumar
+Aspiring Data Analyst
